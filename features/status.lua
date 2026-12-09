@@ -1,2 +1,2 @@
-ProxyFreeV1 = true
-PTHTFree = true
+ProxyFreeV1 = false
+PTHTFree = false
